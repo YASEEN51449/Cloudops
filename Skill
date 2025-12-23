@@ -1,0 +1,31 @@
+Azure Portal:https://portal.azure.com
+Ado Portal:https://aex.dev.azure.com
+Boards [we will be planning in Azure Boards]
+Local System Development[Local Market]
+Store Room[Repo(git)-->Code[Developers]]
+Kitchen[step:1
+        step:2
+        step:3]
+amazon.in[frontend-->Python,React,Angular,.NET,Java]
+[backend-->>net core.,nodejs,java]
+data(database)Mysql,mangodb,mssql,postgresql etc..
+React--> .net-->sql db
+Angualar-->Node js-->Mango db
+Mysql-->.net-->java
+Clent & Solution Architect Decides
+Pipelines(to check the project has any errors in the code
+          to create the production build/package-->Artifact
+          size[Actually heavy]:compile-->build folder)--->Steps varies according to tasks
+Deploy--->url[cloud]eg:Appservice-->can access everyone[Release Pipeline]
+PM-->BA-->Solution Architect-->Scrum Master
+4-->After 5 years-->12-13-->Cloud Architect[35]
+free.css.com-->download[project files]
+local repository-->only access to local
+url--->can access anyone
+Frontend repo-->Frontend code-->Developer-->Clone url-->write-->insert through git
+Backend Repo
+Database repo
+GIT GUI
+GIT COmmands
+Source Control
+Team Explorer
